@@ -13,6 +13,7 @@ mono tools/ILRepack/tools/ILRepack.exe
 mono tools/ILRepack/tools/ILRepack.exe \
   /keyfile:src/signing/LogaryPublic.snk \
   /ver:1.2.3 /xmldocs /internalize /parallel \
+  /targetplatform:v4 \
   /index /verbose /out:Logary.dll \
   src/Logary/bin/Release/Logary.dll \
   src/Logary/bin/Release/FSharp.Actor.dll \
