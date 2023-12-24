@@ -6,3 +6,4 @@ This is a survey/audit of existing forks and work/improvements done in forks, wi
  * https://github.com/BSimonSweet/il-repack/commits/cecil_update_to_0.11.4/
    - https://github.com/gluck/il-repack/pull/316
  * https://github.com/joshua-software-dev/il-repack/commit/e695e548d2894a634a59078707f2ca2b7448fbca
+ * https://github.com/BUTR/BUTR.ILRepack/commit/c524784467e538323b61a74cb4bb5ae8324ad2fb
