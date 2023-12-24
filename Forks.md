@@ -24,4 +24,5 @@ This is a survey/audit of existing forks and work/improvements done in forks, wi
  * https://github.com/iskiselev/il-repack
  * https://github.com/droppedcode/il-repack/commits/master/
  * https://github.com/McCafee/il-repack/tree/master
+ * https://github.com/rdnelson/il-repack/tree/cecil-unfork
  
