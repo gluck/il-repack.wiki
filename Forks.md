@@ -30,3 +30,4 @@ This is a survey/audit of existing forks and work/improvements done in forks, wi
  * https://github.com/McCafee/il-repack/tree/master
  * https://github.com/rdnelson/il-repack/tree/cecil-unfork
  
+https://github.com/timotei/bamlparser
