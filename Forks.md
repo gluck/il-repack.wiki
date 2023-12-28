@@ -1,3 +1,10 @@
+Cecil
+
+```
+git merge-base jbevain/master gluck/master
+51d55cb3e9228638382eefdb4c8a633e2249569e
+```
+
 This is a survey/audit of existing forks and work/improvements done in forks, with the goal to consolidate improvements back into the central repo as much as possible.
 
  * https://github.com/gluck/il-repack
