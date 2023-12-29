@@ -30,9 +30,9 @@ This is a survey/audit of existing forks and work/improvements done in forks, wi
    - [x] https://github.com/gluck/il-repack/pull/316
  * [ ] https://github.com/peters/il-repack
    - [x] https://github.com/peters/il-repack/tree/netstandard
-   - [ ] https://github.com/peters/il-repack/tree/cecil-unfork
-   - [ ] https://github.com/peters/il-repack/tree/netcoreapp
-   - [ ] https://github.com/peters/il-repack/commit/ff06b4705b8874269d24dc7006abde855f96a9f6
+   - [x] https://github.com/peters/il-repack/tree/cecil-unfork
+   - [x] https://github.com/peters/il-repack/tree/netcoreapp
+   - [ ] https://github.com/peters/il-repack/commit/ff06b4705b8874269d24dc7006abde855f96a9f6 - remove Mono.Posix (uses [DllImport for chmod and stat)
  * [ ] https://github.com/JetBrains/il-repack
    - [ ] https://github.com/JetBrains/il-repack/tree/core
    - [ ] https://github.com/JetBrains/il-repack/tree/mf-new-patch
