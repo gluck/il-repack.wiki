@@ -15,19 +15,19 @@ This is a survey/audit of existing forks and work/improvements done in forks, wi
 ## Forks
 
  * [ ] https://github.com/gluck/il-repack
-   - [ ] https://github.com/gluck/il-repack/tree/0.10
+   - [x] https://github.com/gluck/il-repack/tree/0.10
    - [ ] https://github.com/gluck/il-repack/commits/linker/
    - [ ] https://github.com/gluck/il-repack/commits/pdb_roundtrip
  * [ ] https://github.com/mattleibow/il-repack
    - [ ] https://github.com/mattleibow/il-repack/commits/dev/reduce-diff/ (for BSimonSweet PR)
    - [ ] https://github.com/mattleibow/il-repack/commits/dev/symbols-loader
- * [ ] https://github.com/Alexx999/il-repack
-   - [ ] https://github.com/gluck/il-repack/pull/236
-   - [ ] https://github.com/atykhyy/il-repack/commit/0ad35f3404ff8dd7b169c2c1129c5a85ebbf5b77
-   - [ ] https://github.com/Alexx999/il-repack/pull/3 - Copy debug scopes and imports
-   - [ ] https://github.com/rdnelson/il-repack/commit/2dceb19711ff8b2eb3e5155687b1d7ca698813ce
- * [ ] https://github.com/BSimonSweet/il-repack/commits/cecil_update_to_0.11.4/
-   - [ ] https://github.com/gluck/il-repack/pull/316
+ * [x] https://github.com/Alexx999/il-repack
+   - [x] https://github.com/gluck/il-repack/pull/236
+   - [x] https://github.com/atykhyy/il-repack/commit/0ad35f3404ff8dd7b169c2c1129c5a85ebbf5b77
+   - [x] https://github.com/Alexx999/il-repack/pull/3 - Copy debug scopes and imports
+   - [ ] https://github.com/rdnelson/il-repack/commit/2dceb19711ff8b2eb3e5155687b1d7ca698813ce -- bunch of debugging and symbols logic here
+ * [x] https://github.com/BSimonSweet/il-repack/commits/cecil_update_to_0.11.4/
+   - [x] https://github.com/gluck/il-repack/pull/316
  * [ ] https://github.com/peters/il-repack
    - [ ] https://github.com/peters/il-repack/tree/cecil-unfork
    - [ ] https://github.com/peters/il-repack/tree/netcoreapp
