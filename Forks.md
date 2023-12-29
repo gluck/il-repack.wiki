@@ -10,7 +10,7 @@ f2aef65ff21e85d628f84bd586de96374f75e24e
 
 This is a survey/audit of existing forks and work/improvements done in forks, with the goal to consolidate improvements back into the central repo as much as possible.
 
- * https://github.com/gluck/il-repack
+ * [ ] https://github.com/gluck/il-repack
    - https://github.com/gluck/il-repack/tree/0.10
    - https://github.com/gluck/il-repack/commits/linker/
    - https://github.com/gluck/il-repack/commits/pdb_roundtrip
