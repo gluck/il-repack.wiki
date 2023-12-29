@@ -18,9 +18,9 @@ This is a survey/audit of existing forks and work/improvements done in forks, wi
    - [x] https://github.com/gluck/il-repack/tree/0.10
    - [ ] https://github.com/gluck/il-repack/commits/linker/
    - [ ] https://github.com/gluck/il-repack/commits/pdb_roundtrip
- * [ ] https://github.com/mattleibow/il-repack
-   - [ ] https://github.com/mattleibow/il-repack/commits/dev/reduce-diff/ (for BSimonSweet PR)
-   - [ ] https://github.com/mattleibow/il-repack/commits/dev/symbols-loader
+ * [x] https://github.com/mattleibow/il-repack
+   - [x] https://github.com/mattleibow/il-repack/commits/dev/reduce-diff/ (for BSimonSweet PR)
+   - [x] https://github.com/mattleibow/il-repack/commits/dev/symbols-loader
  * [x] https://github.com/Alexx999/il-repack
    - [x] https://github.com/gluck/il-repack/pull/236
    - [x] https://github.com/atykhyy/il-repack/commit/0ad35f3404ff8dd7b169c2c1129c5a85ebbf5b77
