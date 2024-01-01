@@ -43,6 +43,7 @@ This is a survey/audit of existing forks and work/improvements done in forks, wi
  * [ ] https://github.com/joshua-software-dev/il-repack/commit/e695e548d2894a634a59078707f2ca2b7448fbca
  * [ ] https://github.com/BUTR/BUTR.ILRepack/commit/c524784467e538323b61a74cb4bb5ae8324ad2fb
  * [ ] https://github.com/iskiselev/il-repack
+ * [ ] https://github.com/xen2/il-repack/tree/0.10
  * [ ] https://github.com/droppedcode/il-repack/commits/master/
  * [ ] https://github.com/McCafee/il-repack/tree/master
  * [ ] https://github.com/rdnelson/il-repack/tree/cecil-unfork
