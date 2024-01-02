@@ -17,7 +17,8 @@ This is a survey/audit of existing forks and work/improvements done in forks, wi
  * [ ] https://github.com/gluck/il-repack
    - [x] https://github.com/gluck/il-repack/tree/0.10
    - [ ] https://github.com/gluck/il-repack/commits/linker/
-   - [ ] https://github.com/gluck/il-repack/commits/pdb_roundtrip
+   - [x] https://github.com/gluck/il-repack/commits/pdb_roundtrip
+   - [ ] https://github.com/gluck/il-repack/commit/f8cf02be2a8a896e5b59843d48121bcb74ce2fd3 - debug info for async continuations etc
  * [x] https://github.com/mattleibow/il-repack
    - [x] https://github.com/mattleibow/il-repack/commits/dev/reduce-diff/ (for BSimonSweet PR)
    - [x] https://github.com/mattleibow/il-repack/commits/dev/symbols-loader
@@ -35,18 +36,17 @@ This is a survey/audit of existing forks and work/improvements done in forks, wi
    - [x] https://github.com/peters/il-repack/blob/netstandard/ILRepack/PlatformFixer.cs
    - [x] https://github.com/peters/il-repack/commit/ff06b4705b8874269d24dc7006abde855f96a9f6 - remove Mono.Posix (uses [DllImport for chmod and stat)
  * [ ] https://github.com/JetBrains/il-repack
-   - [ ] https://github.com/JetBrains/il-repack/tree/core
-   - [ ] https://github.com/JetBrains/il-repack/tree/mf-new-patch
-   - [ ] https://github.com/JetBrains/il-repack/tree/pdb_roundtrip
-   - [ ] https://github.com/epeshk/il-repack/tree/core
-   - [ ] https://github.com/epeshk/il-repack/tree/core-jb
- * [ ] https://github.com/joshua-software-dev/il-repack/commit/e695e548d2894a634a59078707f2ca2b7448fbca
- * [ ] https://github.com/BUTR/BUTR.ILRepack/commit/c524784467e538323b61a74cb4bb5ae8324ad2fb
- * [ ] https://github.com/iskiselev/il-repack
- * [ ] https://github.com/xen2/il-repack/tree/0.10
- * [ ] https://github.com/droppedcode/il-repack/commits/master/
- * [ ] https://github.com/McCafee/il-repack/tree/master
- * [ ] https://github.com/rdnelson/il-repack/tree/cecil-unfork
+   - [x] https://github.com/JetBrains/il-repack/tree/core
+   - [x] https://github.com/JetBrains/il-repack/tree/mf-new-patch
+   - [x] https://github.com/JetBrains/il-repack/tree/pdb_roundtrip
+   - [x] https://github.com/epeshk/il-repack/tree/core
+   - [x] https://github.com/epeshk/il-repack/tree/core-jb
+ * [x] https://github.com/joshua-software-dev/il-repack/commit/e695e548d2894a634a59078707f2ca2b7448fbca
+ * [x] https://github.com/BUTR/BUTR.ILRepack/commit/c524784467e538323b61a74cb4bb5ae8324ad2fb
+ * [x] https://github.com/iskiselev/il-repack
+ * [x] https://github.com/xen2/il-repack/tree/0.10
+ * [x] https://github.com/droppedcode/il-repack/commits/master/
+ * [x] https://github.com/McCafee/il-repack/tree/master
  
 https://github.com/timotei/bamlparser
 
